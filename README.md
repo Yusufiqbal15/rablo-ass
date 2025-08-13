@@ -91,11 +91,9 @@
 ---
 
 ## Screenshots & Documentation
-- Add screenshots of Docker Hub, AWS ALB, EC2, and GitHub Actions.
-- Document any issues and solutions.
-- Record a video tutorial narrating each step.
 
+- Document any issues and solutions.
 ---
 
 ## Contact
-For any issues, contact: your-email@example.com
+For any issues, contact: yusufiqbal150@gmail.com
