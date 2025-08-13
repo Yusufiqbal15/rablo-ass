@@ -90,10 +90,5 @@
 
 ---
 
-## Screenshots & Documentation
-
-- Document any issues and solutions.
----
-
 ## Contact
 For any issues, contact: yusufiqbal150@gmail.com
